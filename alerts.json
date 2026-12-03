@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "asset_type": "etf",
+    "asset_id": "EUNL.DE",
+    "label": "Core MSCI World",
+    "direction": "below",
+    "target_price_eur": 127.0,
+    "note": "Schutz-Marke (bleibt über +4% im Plus)",
+    "active": true
+  },
+  {
+    "id": 2,
+    "asset_type": "etf",
+    "asset_id": "EUNL.DE",
+    "label": "Core MSCI World",
+    "direction": "above",
+    "target_price_eur": 132.5,
+    "note": "Starkes Hoch — Verkaufschance prüfen",
+    "active": true
+  },
+  {
+    "id": 3,
+    "asset_type": "etf",
+    "asset_id": "XAIX.DE",
+    "label": "AI & Big Data",
+    "direction": "above",
+    "target_price_eur": 222.0,
+    "note": "Break-even inkl. 1 € Gebühr erreicht (im Plus)",
+    "active": true
+  },
+  {
+    "id": 4,
+    "asset_type": "etf",
+    "asset_id": "XAIX.DE",
+    "label": "AI & Big Data",
+    "direction": "below",
+    "target_price_eur": 195.0,
+    "note": "Deutlicher Rücksetzer",
+    "active": true
+  },
+  {
+    "id": 5,
+    "asset_type": "crypto",
+    "asset_id": "solana",
+    "label": "SOL",
+    "direction": "below",
+    "target_price_eur": 60.0,
+    "note": "Dip / Nachkauf-Zone",
+    "active": true
+  },
+  {
+    "id": 6,
+    "asset_type": "crypto",
+    "asset_id": "solana",
+    "label": "SOL",
+    "direction": "above",
+    "target_price_eur": 75.0,
+    "note": "Erholung Richtung Break-even",
+    "active": true
+  },
+  {
+    "id": 7,
+    "asset_type": "crypto",
+    "asset_id": "solana",
+    "label": "SOL",
+    "direction": "above",
+    "target_price_eur": 83.0,
+    "note": "Break-even erreicht (Ø Kauf 82,86 €)",
+    "active": true
+  },
+  {
+    "id": 8,
+    "asset_type": "crypto",
+    "asset_id": "bitcoin",
+    "label": "BTC",
+    "direction": "below",
+    "target_price_eur": 47000.0,
+    "note": "Starker Dip / Nachkauf-Zone",
+    "active": true
+  },
+  {
+    "id": 9,
+    "asset_type": "crypto",
+    "asset_id": "bitcoin",
+    "label": "BTC",
+    "direction": "above",
+    "target_price_eur": 58000.0,
+    "note": "Trendwende / Erholung",
+    "active": true
+  },
+  {
+    "id": 10,
+    "asset_type": "crypto",
+    "asset_id": "bitcoin",
+    "label": "BTC",
+    "direction": "above",
+    "target_price_eur": 69000.0,
+    "note": "Break-even erreicht (Ø Kauf 68.880 €)",
+    "active": true
+  }
+]
