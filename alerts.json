@@ -47,7 +47,9 @@
     "direction": "below",
     "target_price_eur": 60.0,
     "note": "Dip / Nachkauf-Zone",
-    "active": true
+    "active": false,
+    "triggered_at": "04.12.2026 16:32",
+    "triggered_price": 59.25
   },
   {
     "id": 6,
