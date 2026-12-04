@@ -1,10 +1,4 @@
 {
-  "EUNL.DE": {
-    "label": "Core MSCI World",
-    "asset_type": "etf",
-    "shares": 1.6539,
-    "invested_eur": 200.00
-  },
   "XAIX.DE": {
     "label": "AI & Big Data",
     "asset_type": "etf",
@@ -20,7 +14,7 @@
   "bitcoin": {
     "label": "BTC",
     "asset_type": "crypto",
-    "shares": 0.0015,
-    "invested_eur": 103.32
+    "shares": 0.00159,
+    "invested_eur": 109.79
   }
 }
