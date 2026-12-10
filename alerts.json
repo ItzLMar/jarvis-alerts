@@ -7,7 +7,9 @@
     "direction": "below",
     "target_price_eur": 127.0,
     "note": "Schutz-Marke (bleibt über +4% im Plus)",
-    "active": true
+    "active": false,
+    "triggered_at": "10.12.2026 18:00",
+    "triggered_price": 126.945
   },
   {
     "id": 2,
