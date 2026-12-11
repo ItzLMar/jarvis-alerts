@@ -39,7 +39,9 @@
     "direction": "below",
     "target_price_eur": 195.0,
     "note": "Deutlicher Rücksetzer",
-    "active": true
+    "active": false,
+    "triggered_at": "11.12.2026 10:22",
+    "triggered_price": 191.82
   },
   {
     "id": 5,
